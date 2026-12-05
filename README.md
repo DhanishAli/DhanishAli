@@ -15,4 +15,5 @@ I'm currently a Package Designer at Index Knit & Weave, where I develop packagin
 - **Branding & visual identity** — consistent visuals shaped around each brand.
 - **Design tools** — Adobe Photoshop, Illustrator, CorelDRAW and Figma.
 
-— [danu.super.site](https://danu.super.site/) · [GitHub](https://github.com/DhanishAli)
+[![Website](https://img.shields.io/badge/danu.super.site-d0021b?style=flat&logo=googlechrome&logoColor=white)](https://danu.super.site/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/DhanishAli)
