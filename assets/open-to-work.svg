@@ -43,10 +43,8 @@
     <text x="640" y="294" data-slot="not_looking_for_two" data-max="54">Graphic design & visual identity</text>
     <text x="640" y="320" data-slot="not_looking_for_three" data-max="54">Creative work across print and digital</text>
   </g>
-  <g stroke="#d4a017" stroke-width="1.6" stroke-linecap="round">
-    <path d="M623 260 l6 6 M629 260 l-6 6"/>
-    <path d="M623 286 l6 6 M629 286 l-6 6"/>
-    <path d="M623 312 l6 6 M629 312 l-6 6"/>
+  <g fill="#d4a017">
+    <circle cx="626" cy="263" r="3"/><circle cx="626" cy="289" r="3"/><circle cx="626" cy="315" r="3"/>
   </g>
 
   <!-- Facts strip -->

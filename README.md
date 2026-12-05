@@ -20,5 +20,5 @@ I'm not actively looking for a new role, but I'm always happy to hear about inte
 - **Creative tools** — Adobe Photoshop, Illustrator, CorelDRAW and Figma
 
 
-[![Website](https://img.shields.io/badge/danu.super.site-d0021b?style=flat&logo=googlechrome&logoColor=white)](https://danu.super.site/)
+[![Website](https://img.shields.io/badge/danu.super.site-16a34a?style=flat&logo=googlechrome&logoColor=white)](https://danu.super.site/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/DhanishAli)
