@@ -1,19 +1,24 @@
 <p align="center">
-  <img src="./assets/swiss-grid.svg" alt="Dhaanis Ali — Graphic Designer" width="100%" />
+  <img src="./assets/open-to-work.svg" alt="Dhaanis Ali — open to interesting opportunities" width="100%" />
 </p>
 
-### About Me
+### a little about me
 
-I'm Dhaanis Ali, also known as Danu — a graphic designer based in Chennai, India. I have over three years of hands-on experience creating visual work across packaging, product presentation, branding and print and digital media.
+I'm Dhaanis Ali, also known as Danu — a graphic designer based in Chennai, India, with 3+ years of practical experience across packaging, product presentation, branding, print and digital design.
 
-I'm currently a Package Designer at Index Knit & Weave, where I develop packaging that strengthens product presentation and communicates clearly. I enjoy turning ideas into thoughtful visuals, balancing creativity with practical production needs.
+I'm currently working as a Package Designer at Index Knit & Weave. My work involves creating distinctive packaging and product visuals while collaborating with marketing, production and design teams.
 
-###
+### open to
 
-- **Packaging & product design** — packaging concepts, product labels and presentation.
-- **Graphic design** — brochures, flyers, posters, banners and digital creatives.
-- **Branding & visual identity** — consistent visuals shaped around each brand.
-- **Design tools** — Adobe Photoshop, Illustrator, CorelDRAW and Figma.
+I'm not actively looking for a new role, but I'm always happy to hear about interesting opportunities, thoughtful collaborations and creative projects that feel like a good fit.
+
+### areas I enjoy
+
+- **Packaging & product design** — packaging concepts, labels and product presentation
+- **Graphic design** — brochures, flyers, posters, banners and digital creatives
+- **Branding & visual identity** — cohesive visuals and brand communication
+- **Creative tools** — Adobe Photoshop, Illustrator, CorelDRAW and Figma
+
 
 [![Website](https://img.shields.io/badge/danu.super.site-d0021b?style=flat&logo=googlechrome&logoColor=white)](https://danu.super.site/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/DhanishAli)
