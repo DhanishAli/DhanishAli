@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/open-to-work.svg" alt="Dhaanis Ali — open to interesting opportunities" width="100%" />
+  <img src="./assets/open-to-work-banner.svg" alt="Dhaanis Ali — open to interesting opportunities" width="100%" />
 </p>
 
 ### a little about me
